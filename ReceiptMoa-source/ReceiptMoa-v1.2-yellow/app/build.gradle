@@ -1,0 +1,5 @@
+plugins { id 'com.android.application' }
+android { namespace 'com.receiptmoa.app'; compileSdk 35
+ defaultConfig { applicationId 'com.receiptmoa.app'; minSdk 23; targetSdk 32; versionCode 3; versionName '1.2' }
+}
+dependencies { implementation 'com.google.mlkit:text-recognition-korean:16.0.1' }
